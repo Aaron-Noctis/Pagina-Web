@@ -1,0 +1,178 @@
+ <!DOCTYPE html>
+<html>
+    <head>
+    <link rel="stylesheet" type="text/css" href="DnD2.css"/>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1"> 
+    <title>Tabla de D&D</title>
+</head>
+<body>
+<aside class="sidebar">
+  <div class="intro">
+    <div class="logo">🐉</div>
+    <div class="texto-intro">
+      <h1>Grimorio</h1>
+      <small>D&D 5e Manager</small>
+    </div>
+  </div>
+
+  <nav>
+    <div class="nav-section">
+      <div class="nav-label">Personajes</div>
+      <a class="nav-item" href="DnD.html"><span class="nav-icon">🏠</span> Inicio</a>
+      <a class="nav-item" href="crear-ficha.html"><span class="nav-icon">📝</span> Crear ficha</a>
+      <a class="nav-item" href="mis-traumados.html"><span class="nav-icon">🧙</span> Mis personajes</a>
+    </div>
+
+    <div class="nav-section">
+      <div class="nav-label">Compendio</div>
+      <a class="nav-item" href="bestiario.html"><span class="nav-icon">👹</span> Bestiario</a>
+      <a class="nav-item" href="razas.html"><span class="nav-icon">🧝</span> Razas jugables</a>
+      <a class="nav-item" href="equipo.html"><span class="nav-icon">⚔️</span> Equipo</a>
+    </div>
+  </nav>
+
+  <div class="sidebar-footer">
+    <div>⚙️ Cuenta: <strong>DM_Aventurero</strong></div>
+    <div style="margin-top:4px;">v0.1 · Maqueta conceptual</div>
+  </div>
+</aside>
+    <div class="table-wrap">
+      <h4>⚔️ Armas</h4>
+      <table>
+        <thead>
+          <tr>
+            <th>Nombre</th>
+            <th>Tipo</th>
+            <th>Daño</th>
+            <th>Propiedades</th>
+            <th>Modificador</th>
+            <th>Precio</th>
+          </tr>
+        </thead>
+        <tbody>
+            <tr>
+              <td>Espada larga</td>
+              <td>Arma cuerpo a cuerpo</td>
+              <td>1d8 / Versátil (1d10)</td>
+              <td>Versátil, Sutil</td>
+              <td><input type="text" value="+4" style="width:56px; text-align:center; background:var(--bg-deep); border:1px solid var(--border); border-radius:6px; color:var(--accent-soft); padding:4px;"></td>
+              <td>15 gp</td>
+            </tr>
+            <tr>
+              <td>Arco largo</td>
+              <td>Arma a distancia</td>
+              <td>1d8</td>
+              <td>Dos manos, Munición, Alcance</td>
+              <td><input type="text" value="+3" style="width:56px; text-align:center; background:var(--bg-deep); border:1px solid var(--border); border-radius:6px; color:var(--accent-soft); padding:4px;"></td>
+              <td>50 gp</td>
+            </tr>
+            <tr>
+                <td>Guadaña</td>
+                <td>Arma cuerpo a cuerpo</td>
+                <td>1d10</td>
+                <td>Pesada, Dos manos</td>
+                <td><input type="text" value="+2" style="width:56px; text-align:center; background:var(--bg-deep); border:1px solid var(--border); border-radius:6px; color:var(--accent-soft); padding:4px;"></td>
+                <td>20 gp</td>
+            </tr>
+            <tr>
+                <td>Ballesta ligera</td>
+                <td>Arma a distancia</td>
+                <td>1d8</td>
+                <td>Munición, Alcance, Recarga</td>
+                <td><input type="text" value="+3" style="width:56px; text-align:center; background:var(--bg-deep); border:1px solid var(--border); border-radius:6px; color:var(--accent-soft); padding:4px;"></td>
+                <td>25 gp</td>
+            </tr>
+        </tbody>
+      </table>
+ </div>
+    <div class="table-wrap">
+      <h4>🛡️ Armaduras</h4>
+      <table>
+        <thead>
+          <tr><th>Nombre</th><th>Tipo</th><th>CA</th><th>Modificador</th><th>Fuerza req.</th><th>Sigilo</th><th></th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Armadura de cuero</strong></td>
+            <td>Ligera</td>
+            <td>11 + DES</td>
+            <td><input type="text" value="+3" style="width:56px; text-align:center; background:var(--bg-deep); border:1px solid var(--border); border-radius:6px; color:var(--accent-soft); padding:4px;"></td>
+            <td>—</td>
+            <td>—</td>
+          </tr>
+          <tr>
+            <td><strong>Cota de malla</strong></td>
+            <td>Mediana</td>
+            <td>14 + DES (máx 2)</td>
+            <td><input type="text" value="+3" style="width:56px; text-align:center; background:var(--bg-deep); border:1px solid var(--border); border-radius:6px; color:var(--accent-soft); padding:4px;"></td>
+            <td>—</td>
+            <td>—</td>
+          </tr>
+          <tr>
+            <td><strong>Coraza</strong></td>
+            <td>Pesada</td>
+            <td>18</td>
+            <td><input type="text" value="+3" style="width:56px; text-align:center; background:var(--bg-deep); border:1px solid var(--border); border-radius:6px; color:var(--accent-soft); padding:4px;"></td>
+            <td>15</td>
+            <td>Desventaja</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="table-wrap">
+      <h4>✨ Otras cosas</h4>
+      <table>
+        <thead>
+          <tr><th>Nombre</th><th>Rareza</th><th>Efecto</th><th>Requiere sintonización</th><th></th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Poción de Curación</strong></td>
+            <td>Común</td>
+            <td>recupera 2d4 + 3 puntos de golpe</td>
+            <td>No</td>
+          </tr>
+          <tr>
+            <td><strong>Colgante de los 12</strong></td>
+            <td>???</td>
+            <td>Permite comunicarte a grandes distancias con otro portador... tambien tiene algo raro dentro</td>
+            <td>Si</td>
+          </tr>
+          <tr>
+            <td><strong>Pergamino de Manos Ardientes</strong></td>
+            <td>Raro</td>
+            <td>Lanza el hechizo de Manos Ardientes como acción adicional</td>
+            <td>No</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="table-wrap">
+  <h4>🧰 Herramientas y equipo de exploración</h4>
+      <table>
+        <thead>
+          <tr><th>Nombre</th><th>Categoría</th><th>Uso</th><th></th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Herramientas de ladrón</strong></td>
+            <td>Herramientas</td>
+            <td>Abrir cerraduras, desactivar trampas</td>
+          </tr>
+          <tr>
+            <td><strong>Cuerda de cáñamo (50 ft)</strong></td>
+            <td>Exploración</td>
+            <td>Escalar, atar, descender</td>
+          </tr>
+          <tr>
+            <td><strong>Antorcha</strong></td>
+            <td>Exploración</td>
+            <td>Ilumina 20 ft, 1 h de duración</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+ 
+ 
